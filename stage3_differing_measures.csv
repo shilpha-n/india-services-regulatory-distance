@@ -1,0 +1,269 @@
+pair,sector_code,policy_area,code,label,is_memo,answer_IND,answer_AUS,answer_GBR
+IND-AUS,J61,Restrictions on foreign entry,1_16_1,Commercial presence is required in order to provide cross-border services,False,yes,no,no
+IND-AUS,J61,Restrictions on foreign entry,1_16_2,Local presence is required for cross-border supply,False,no,yes,no
+IND-AUS,J61,Restrictions on foreign entry,1_20_2,Cross-border transfer of personal data is possible when certain private sector safeguards are in place,False,no,yes,no
+IND-AUS,J61,Restrictions on foreign entry,1_4_1,Board of directors: majority must be nationals,False,yes,no,no
+IND-AUS,J61,Restrictions on foreign entry,1_4_3,Board of directors: at least one must be national,False,yes,no,no
+IND-AUS,J61,Restrictions on foreign entry,1_4_6,Managers must be resident,False,yes,no,no
+IND-AUS,J61,Restrictions on foreign entry,1_5_1,Screening explicitly considers economic interests,False,no,yes,no
+IND-AUS,J61,Restrictions on foreign entry,1_5_3,Memo: thresholds for screening projects,True,no,yes,no
+IND-AUS,J61,Restrictions on movement of people,2_3_1,Limitation on duration of stay for intra-corporate transferees (months),False,24,48,60
+IND-AUS,J61,Restrictions on movement of people,2_3_2,Limitation on duration of stay for contractual services suppliers (months),False,24,48,6
+IND-AUS,J61,Restrictions on movement of people,2_3_3,Limitation on duration of stay for independent services suppliers (months),False,24,48,6
+IND-AUS,J61,Other discriminatory measures,3_2_2,Public procurement: Procurement regulation explicitly prohibits discrimination of foreign suppliers,False,no,yes,no
+IND-AUS,J61,Other discriminatory measures,3_2_25,Memo: thresholds above which tender is mandated,True,no,yes,yes
+IND-AUS,J61,Other discriminatory measures,3_2_26,Memo: The procurement process below the value thresholds affects the conditions of competition in favour of local firms,True,no,yes,no
+IND-AUS,J61,Other discriminatory measures,3_2_3,Public procurement: The procurement process affects the conditions of competition in favour of local firms,False,no,yes,no
+IND-AUS,J61,Other discriminatory measures,3_2_8,Access to the procurement market is conditional on reciprocity,False,yes,no,no
+IND-AUS,J61,Barriers to competition,4_11_1,Number portability is required,False,no,yes,yes
+IND-AUS,J61,Barriers to competition,4_11_2,Time and conditions for porting are regulated,False,no,yes,yes
+IND-AUS,J61,Barriers to competition,4_13_1,Use it or lose it applies to spectrum,False,yes,no,no
+IND-AUS,J61,Barriers to competition,4_22_3,Access to mobile networks is mandated,False,yes,no,yes
+IND-AUS,J61,Barriers to competition,4_22_4,Mobile call origination rates are regulated,False,yes,no,no
+IND-AUS,J61,Barriers to competition,4_22_5,A reference offer is mandated for mobile call origination,False,yes,no,no
+IND-AUS,J61,Barriers to competition,4_23_1,Retail prices are regulated,False,yes,no,no
+IND-AUS,J61,Barriers to competition,4_25_23,Memo: There is at least one dominant firm in the mobile retail market,True,yes,no,no
+IND-AUS,J61,Barriers to competition,4_6_1,Minimum capital requirements,False,yes,no,no
+IND-AUS,J61,Barriers to competition,4_7_1,Restrictions on advertising,False,yes,no,no
+IND-AUS,J61,Barriers to competition,4_9_1,The government can overrule the decision of the regulator,False,yes,no,no
+IND-AUS,J61,Regulatory transparency,5_25_31,Memo: Participation in the WTO Reference Paper on Services Domestic Regulation,True,no,yes,yes
+IND-AUS,J61,Regulatory transparency,5_3_1,Range of visa processing time (days),False,3,19,21
+IND-AUS,J61,Regulatory transparency,5_3_3,Cost to obtain a business visa (USD),False,102.5,131.03,169.91
+IND-AUS,J61,Regulatory transparency,5_3_4,Number of documents needed to obtain a business visa,False,5,7,2
+IND-GBR,J61,Restrictions on foreign entry,1_16_1,Commercial presence is required in order to provide cross-border services,False,yes,no,no
+IND-GBR,J61,Restrictions on foreign entry,1_1_3,There are limits to the proportion of shares that can be acquired by foreign investors in publicly-controlled firms,False,yes,yes,no
+IND-GBR,J61,Restrictions on foreign entry,1_4_1,Board of directors: majority must be nationals,False,yes,no,no
+IND-GBR,J61,Restrictions on foreign entry,1_4_3,Board of directors: at least one must be national,False,yes,no,no
+IND-GBR,J61,Restrictions on foreign entry,1_4_4,Board of directors: at least one must be resident,False,yes,yes,no
+IND-GBR,J61,Restrictions on foreign entry,1_4_6,Managers must be resident,False,yes,no,no
+IND-GBR,J61,Restrictions on foreign entry,1_7_1,Acquisition and use of land and real estate by foreigners is restricted,False,yes,yes,no
+IND-GBR,J61,Restrictions on movement of people,2_2_1,Labour market tests: intra-corporate transferees,False,yes,yes,no
+IND-GBR,J61,Restrictions on movement of people,2_2_2,Labour market tests: contractual services suppliers,False,yes,yes,no
+IND-GBR,J61,Restrictions on movement of people,2_2_3,Labour market tests: independent services suppliers,False,yes,yes,no
+IND-GBR,J61,Restrictions on movement of people,2_3_1,Limitation on duration of stay for intra-corporate transferees (months),False,24,48,60
+IND-GBR,J61,Restrictions on movement of people,2_3_2,Limitation on duration of stay for contractual services suppliers (months),False,24,48,6
+IND-GBR,J61,Restrictions on movement of people,2_3_3,Limitation on duration of stay for independent services suppliers (months),False,24,48,6
+IND-GBR,J61,Restrictions on movement of people,2_50_1,Other restrictions to movement of people,False,no,no,yes
+IND-GBR,J61,Other discriminatory measures,3_2_1,Public procurement: Explicit preferences for local suppliers,False,yes,yes,no
+IND-GBR,J61,Other discriminatory measures,3_2_25,Memo: thresholds above which tender is mandated,True,no,yes,yes
+IND-GBR,J61,Other discriminatory measures,3_2_8,Access to the procurement market is conditional on reciprocity,False,yes,no,no
+IND-GBR,J61,Barriers to competition,4_10_1,Contracts for universal services obligations are assigned on a competitive basis,False,no,no,yes
+IND-GBR,J61,Barriers to competition,4_11_1,Number portability is required,False,no,yes,yes
+IND-GBR,J61,Barriers to competition,4_11_2,Time and conditions for porting are regulated,False,no,yes,yes
+IND-GBR,J61,Barriers to competition,4_13_1,Use it or lose it applies to spectrum,False,yes,no,no
+IND-GBR,J61,Barriers to competition,4_19_3,A reference offer is mandated for wholesale access to leased lines,False,yes,yes,no
+IND-GBR,J61,Barriers to competition,4_22_1,Fixed call origination rates are regulated,False,yes,yes,no
+IND-GBR,J61,Barriers to competition,4_22_2,A reference offer is mandated for fixed call origination,False,yes,yes,no
+IND-GBR,J61,Barriers to competition,4_22_4,Mobile call origination rates are regulated,False,yes,no,no
+IND-GBR,J61,Barriers to competition,4_22_5,A reference offer is mandated for mobile call origination,False,yes,no,no
+IND-GBR,J61,Barriers to competition,4_23_1,Retail prices are regulated,False,yes,no,no
+IND-GBR,J61,Barriers to competition,4_25_20,Memo: there is at least one dominant firm in the market for wholesale fixed call origination,True,yes,yes,no
+IND-GBR,J61,Barriers to competition,4_25_221,Memo: There is at least one dominant firm in the mobile termination market,True,yes,yes,no
+IND-GBR,J61,Barriers to competition,4_25_23,Memo: There is at least one dominant firm in the mobile retail market,True,yes,no,no
+IND-GBR,J61,Barriers to competition,4_3_1,"National, state or provincial government control at least one major firm in the sector",False,yes,yes,no
+IND-GBR,J61,Barriers to competition,4_6_1,Minimum capital requirements,False,yes,no,no
+IND-GBR,J61,Barriers to competition,4_7_1,Restrictions on advertising,False,yes,no,no
+IND-GBR,J61,Barriers to competition,4_9_1,The government can overrule the decision of the regulator,False,yes,no,no
+IND-GBR,J61,Regulatory transparency,5_25_31,Memo: Participation in the WTO Reference Paper on Services Domestic Regulation,True,no,yes,yes
+IND-GBR,J61,Regulatory transparency,5_3_1,Range of visa processing time (days),False,3,19,21
+IND-GBR,J61,Regulatory transparency,5_3_3,Cost to obtain a business visa (USD),False,102.5,131.03,169.91
+IND-GBR,J61,Regulatory transparency,5_3_4,Number of documents needed to obtain a business visa,False,5,7,2
+IND-AUS,J62_63,Restrictions on foreign entry,1_16_2,Local presence is required for cross-border supply,False,no,yes,no
+IND-AUS,J62_63,Restrictions on foreign entry,1_1_3,There are limits to the proportion of shares that can be acquired by foreign investors in publicly-controlled firms,False,yes,no,no
+IND-AUS,J62_63,Restrictions on foreign entry,1_20_2,Cross-border transfer of personal data is possible when certain private sector safeguards are in place,False,no,yes,no
+IND-AUS,J62_63,Restrictions on foreign entry,1_4_6,Managers must be resident,False,yes,no,no
+IND-AUS,J62_63,Restrictions on foreign entry,1_5_1,Screening explicitly considers economic interests,False,no,yes,no
+IND-AUS,J62_63,Restrictions on foreign entry,1_5_3,Memo: thresholds for screening projects,True,no,yes,no
+IND-AUS,J62_63,Restrictions on movement of people,2_3_1,Limitation on duration of stay for intra-corporate transferees (months),False,36,48,60
+IND-AUS,J62_63,Restrictions on movement of people,2_3_2,Limitation on duration of stay for contractual services suppliers (months),False,36,48,6
+IND-AUS,J62_63,Restrictions on movement of people,2_3_3,Limitation on duration of stay for independent services suppliers (months),False,36,48,6
+IND-AUS,J62_63,Restrictions on movement of people,2_6_1,Laws or regulations establish a process for recognising qualifications gained abroad,False,yes,no,yes
+IND-AUS,J62_63,Other discriminatory measures,3_2_2,Public procurement: Procurement regulation explicitly prohibits discrimination of foreign suppliers,False,no,yes,no
+IND-AUS,J62_63,Other discriminatory measures,3_2_25,Memo: thresholds above which tender is mandated,True,no,yes,yes
+IND-AUS,J62_63,Other discriminatory measures,3_2_26,Memo: The procurement process below the value thresholds affects the conditions of competition in favour of local firms,True,no,yes,no
+IND-AUS,J62_63,Other discriminatory measures,3_2_3,Public procurement: The procurement process affects the conditions of competition in favour of local firms,False,no,yes,no
+IND-AUS,J62_63,Other discriminatory measures,3_2_8,Access to the procurement market is conditional on reciprocity,False,yes,no,no
+IND-AUS,J62_63,Regulatory transparency,5_25_31,Memo: Participation in the WTO Reference Paper on Services Domestic Regulation,True,no,yes,yes
+IND-AUS,J62_63,Regulatory transparency,5_3_1,Range of visa processing time (days),False,3,19,21
+IND-AUS,J62_63,Regulatory transparency,5_3_3,Cost to obtain a business visa (USD),False,102.5,131.03,169.91
+IND-AUS,J62_63,Regulatory transparency,5_3_4,Number of documents needed to obtain a business visa,False,5,7,2
+IND-GBR,J62_63,Restrictions on foreign entry,1_1_3,There are limits to the proportion of shares that can be acquired by foreign investors in publicly-controlled firms,False,yes,no,no
+IND-GBR,J62_63,Restrictions on foreign entry,1_4_4,Board of directors: at least one must be resident,False,yes,yes,no
+IND-GBR,J62_63,Restrictions on foreign entry,1_4_6,Managers must be resident,False,yes,no,no
+IND-GBR,J62_63,Restrictions on foreign entry,1_7_1,Acquisition and use of land and real estate by foreigners is restricted,False,yes,yes,no
+IND-GBR,J62_63,Restrictions on movement of people,2_2_1,Labour market tests: intra-corporate transferees,False,yes,yes,no
+IND-GBR,J62_63,Restrictions on movement of people,2_2_2,Labour market tests: contractual services suppliers,False,yes,yes,no
+IND-GBR,J62_63,Restrictions on movement of people,2_2_3,Labour market tests: independent services suppliers,False,yes,yes,no
+IND-GBR,J62_63,Restrictions on movement of people,2_3_1,Limitation on duration of stay for intra-corporate transferees (months),False,36,48,60
+IND-GBR,J62_63,Restrictions on movement of people,2_3_2,Limitation on duration of stay for contractual services suppliers (months),False,36,48,6
+IND-GBR,J62_63,Restrictions on movement of people,2_3_3,Limitation on duration of stay for independent services suppliers (months),False,36,48,6
+IND-GBR,J62_63,Restrictions on movement of people,2_50_1,Other restrictions to movement of people,False,no,no,yes
+IND-GBR,J62_63,Other discriminatory measures,3_2_1,Public procurement: Explicit preferences for local suppliers,False,yes,yes,no
+IND-GBR,J62_63,Other discriminatory measures,3_2_25,Memo: thresholds above which tender is mandated,True,no,yes,yes
+IND-GBR,J62_63,Other discriminatory measures,3_2_8,Access to the procurement market is conditional on reciprocity,False,yes,no,no
+IND-GBR,J62_63,Regulatory transparency,5_25_31,Memo: Participation in the WTO Reference Paper on Services Domestic Regulation,True,no,yes,yes
+IND-GBR,J62_63,Regulatory transparency,5_3_1,Range of visa processing time (days),False,3,19,21
+IND-GBR,J62_63,Regulatory transparency,5_3_3,Cost to obtain a business visa (USD),False,102.5,131.03,169.91
+IND-GBR,J62_63,Regulatory transparency,5_3_4,Number of documents needed to obtain a business visa,False,5,7,2
+IND-AUS,K64,Restrictions on foreign entry,1_10_1,Restrictions on cross-border mergers and acquisitions (M&A),False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_14_2,Restrictions on the branch network,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_16_12,Commercial presence is required: Lending,False,yes,no,yes
+IND-AUS,K64,Restrictions on foreign entry,1_16_13,Commercial presence is required: Payment services,False,yes,no,yes
+IND-AUS,K64,Restrictions on foreign entry,1_16_2,Local presence is required for cross-border supply,False,no,yes,no
+IND-AUS,K64,Restrictions on foreign entry,1_17_22,Limitations on cross-border transfers by customers,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_17_23,Restrictions on internet banking,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_1_1,Foreign equity restrictions: maximum foreign equity share allowed (%),False,74,100,100
+IND-AUS,K64,Restrictions on foreign entry,1_1_3,There are limits to the proportion of shares that can be acquired by foreign investors in publicly-controlled firms,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_20_2,Cross-border transfer of personal data is possible when certain private sector safeguards are in place,False,no,yes,no
+IND-AUS,K64,Restrictions on foreign entry,1_20_5,Cross-border data flows: certain data must be stored locally,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_2_4,Legal form: restrictions on foreign branches,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_3_2,Quotas or economic needs tests are applied in the allocation of licences,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_3_6,Criteria to obtain a licence are more stringent for foreign companies,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_4_1,Board of directors: majority must be nationals,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_4_3,Board of directors: at least one must be national,False,yes,no,no
+IND-AUS,K64,Restrictions on foreign entry,1_5_1,Screening explicitly considers economic interests,False,no,yes,no
+IND-AUS,K64,Restrictions on foreign entry,1_5_3,Memo: thresholds for screening projects,True,no,yes,no
+IND-AUS,K64,Restrictions on foreign entry,1_9_1,Conditions on subsequent transfer of capital and investments,False,no,yes,no
+IND-AUS,K64,Restrictions on movement of people,2_3_1,Limitation on duration of stay for intra-corporate transferees (months),False,24,48,60
+IND-AUS,K64,Restrictions on movement of people,2_3_2,Limitation on duration of stay for contractual services suppliers (months),False,24,48,6
+IND-AUS,K64,Restrictions on movement of people,2_3_3,Limitation on duration of stay for independent services suppliers (months),False,24,48,6
+IND-AUS,K64,Other discriminatory measures,3_2_2,Public procurement: Procurement regulation explicitly prohibits discrimination of foreign suppliers,False,no,yes,no
+IND-AUS,K64,Other discriminatory measures,3_2_25,Memo: thresholds above which tender is mandated,True,no,yes,yes
+IND-AUS,K64,Other discriminatory measures,3_2_26,Memo: The procurement process below the value thresholds affects the conditions of competition in favour of local firms,True,no,yes,no
+IND-AUS,K64,Other discriminatory measures,3_2_3,Public procurement: The procurement process affects the conditions of competition in favour of local firms,False,no,yes,no
+IND-AUS,K64,Other discriminatory measures,3_2_8,Access to the procurement market is conditional on reciprocity,False,yes,no,no
+IND-AUS,K64,Other discriminatory measures,3_3_62,Deviation from international standards: Accounting rules (IFRS),False,yes,no,no
+IND-AUS,K64,Other discriminatory measures,3_4_14,Restrictions on extending loans or taking deposits in foreign currency,False,yes,no,no
+IND-AUS,K64,Other discriminatory measures,3_5_3,Restrictions on lending to non-residents for domestically licensed banks,False,yes,no,no
+IND-AUS,K64,Other discriminatory measures,3_6_41,Restrictions on raising capital domestically for foreign banks,False,yes,no,no
+IND-AUS,K64,Barriers to competition,4_11_117,Directed credit schemes,False,yes,no,no
+IND-AUS,K64,Barriers to competition,4_12_174,Interest rates on deposits are regulated,False,yes,no,no
+IND-AUS,K64,Barriers to competition,4_13_7,Early repayment conditions and fees are regulated,False,no,yes,yes
+IND-AUS,K64,Barriers to competition,4_3_1,"National, state or provincial government control at least one major firm in the sector",False,yes,no,no
+IND-AUS,K64,Barriers to competition,4_7_1,Restrictions on advertising,False,no,yes,no
+IND-AUS,K64,Regulatory transparency,5_25_31,Memo: Participation in the WTO Reference Paper on Services Domestic Regulation,True,no,yes,yes
+IND-AUS,K64,Regulatory transparency,5_25_32,Memo: Applications in electronic format are accepted,True,no,yes,yes
+IND-AUS,K64,Regulatory transparency,5_3_1,Range of visa processing time (days),False,3,19,21
+IND-AUS,K64,Regulatory transparency,5_3_3,Cost to obtain a business visa (USD),False,102.5,131.03,169.91
+IND-AUS,K64,Regulatory transparency,5_3_4,Number of documents needed to obtain a business visa,False,5,7,2
+IND-AUS,K64,Regulatory transparency,5_9_1,Licences are allocated according to publicly available criteria,False,no,yes,yes
+IND-AUS,K64,Regulatory transparency,5_9_2,"Applicants must be informed of the final decision, including the reasons for denial of licences",False,no,yes,yes
+IND-GBR,K64,Restrictions on foreign entry,1_10_1,Restrictions on cross-border mergers and acquisitions (M&A),False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_14_2,Restrictions on the branch network,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_17_22,Limitations on cross-border transfers by customers,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_17_23,Restrictions on internet banking,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_1_1,Foreign equity restrictions: maximum foreign equity share allowed (%),False,74,100,100
+IND-GBR,K64,Restrictions on foreign entry,1_1_3,There are limits to the proportion of shares that can be acquired by foreign investors in publicly-controlled firms,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_20_5,Cross-border data flows: certain data must be stored locally,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_2_4,Legal form: restrictions on foreign branches,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_3_2,Quotas or economic needs tests are applied in the allocation of licences,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_3_6,Criteria to obtain a licence are more stringent for foreign companies,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_4_1,Board of directors: majority must be nationals,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_4_3,Board of directors: at least one must be national,False,yes,no,no
+IND-GBR,K64,Restrictions on foreign entry,1_4_4,Board of directors: at least one must be resident,False,yes,yes,no
+IND-GBR,K64,Restrictions on foreign entry,1_4_6,Managers must be resident,False,yes,yes,no
+IND-GBR,K64,Restrictions on foreign entry,1_7_1,Acquisition and use of land and real estate by foreigners is restricted,False,yes,yes,no
+IND-GBR,K64,Restrictions on movement of people,2_2_1,Labour market tests: intra-corporate transferees,False,yes,yes,no
+IND-GBR,K64,Restrictions on movement of people,2_2_2,Labour market tests: contractual services suppliers,False,yes,yes,no
+IND-GBR,K64,Restrictions on movement of people,2_2_3,Labour market tests: independent services suppliers,False,yes,yes,no
+IND-GBR,K64,Restrictions on movement of people,2_3_1,Limitation on duration of stay for intra-corporate transferees (months),False,24,48,60
+IND-GBR,K64,Restrictions on movement of people,2_3_2,Limitation on duration of stay for contractual services suppliers (months),False,24,48,6
+IND-GBR,K64,Restrictions on movement of people,2_3_3,Limitation on duration of stay for independent services suppliers (months),False,24,48,6
+IND-GBR,K64,Restrictions on movement of people,2_50_1,Other restrictions to movement of people,False,no,no,yes
+IND-GBR,K64,Other discriminatory measures,3_2_1,Public procurement: Explicit preferences for local suppliers,False,yes,yes,no
+IND-GBR,K64,Other discriminatory measures,3_2_25,Memo: thresholds above which tender is mandated,True,no,yes,yes
+IND-GBR,K64,Other discriminatory measures,3_2_8,Access to the procurement market is conditional on reciprocity,False,yes,no,no
+IND-GBR,K64,Other discriminatory measures,3_3_62,Deviation from international standards: Accounting rules (IFRS),False,yes,no,no
+IND-GBR,K64,Other discriminatory measures,3_4_14,Restrictions on extending loans or taking deposits in foreign currency,False,yes,no,no
+IND-GBR,K64,Other discriminatory measures,3_5_3,Restrictions on lending to non-residents for domestically licensed banks,False,yes,no,no
+IND-GBR,K64,Other discriminatory measures,3_6_41,Restrictions on raising capital domestically for foreign banks,False,yes,no,no
+IND-GBR,K64,Barriers to competition,4_11_117,Directed credit schemes,False,yes,no,no
+IND-GBR,K64,Barriers to competition,4_12_171,Contractual interest rates on loans are regulated,False,no,no,yes
+IND-GBR,K64,Barriers to competition,4_12_174,Interest rates on deposits are regulated,False,yes,no,no
+IND-GBR,K64,Barriers to competition,4_13_7,Early repayment conditions and fees are regulated,False,no,yes,yes
+IND-GBR,K64,Barriers to competition,4_14_4,Product tying is regulated,False,yes,yes,no
+IND-GBR,K64,Barriers to competition,4_3_1,"National, state or provincial government control at least one major firm in the sector",False,yes,no,no
+IND-GBR,K64,Barriers to competition,4_9_4,The government has discretionary control over funding of the supervisory agency,False,yes,yes,no
+IND-GBR,K64,Regulatory transparency,5_10_1,Restrictions related to the duration and renewal of licences,False,no,no,yes
+IND-GBR,K64,Regulatory transparency,5_25_31,Memo: Participation in the WTO Reference Paper on Services Domestic Regulation,True,no,yes,yes
+IND-GBR,K64,Regulatory transparency,5_25_32,Memo: Applications in electronic format are accepted,True,no,yes,yes
+IND-GBR,K64,Regulatory transparency,5_3_1,Range of visa processing time (days),False,3,19,21
+IND-GBR,K64,Regulatory transparency,5_3_3,Cost to obtain a business visa (USD),False,102.5,131.03,169.91
+IND-GBR,K64,Regulatory transparency,5_3_4,Number of documents needed to obtain a business visa,False,5,7,2
+IND-GBR,K64,Regulatory transparency,5_9_1,Licences are allocated according to publicly available criteria,False,no,yes,yes
+IND-GBR,K64,Regulatory transparency,5_9_2,"Applicants must be informed of the final decision, including the reasons for denial of licences",False,no,yes,yes
+IND-GBR,K64,Regulatory transparency,5_9_3,There is a maximum time allowed to the regulator for decisions on applications,False,no,no,yes
+IND-AUS,K65,Restrictions on foreign entry,1_10_1,Restrictions on cross-border mergers and acquisitions (M&A),False,yes,no,no
+IND-AUS,K65,Restrictions on foreign entry,1_16_14,Local availability test for cross-border trade,False,no,yes,no
+IND-AUS,K65,Restrictions on foreign entry,1_16_2,Local presence is required for cross-border supply,False,no,yes,no
+IND-AUS,K65,Restrictions on foreign entry,1_1_3,There are limits to the proportion of shares that can be acquired by foreign investors in publicly-controlled firms,False,yes,no,no
+IND-AUS,K65,Restrictions on foreign entry,1_20_2,Cross-border transfer of personal data is possible when certain private sector safeguards are in place,False,no,yes,no
+IND-AUS,K65,Restrictions on foreign entry,1_20_5,Cross-border data flows: certain data must be stored locally,False,yes,no,no
+IND-AUS,K65,Restrictions on foreign entry,1_3_2,Quotas or economic needs tests are applied in the allocation of licences,False,yes,no,no
+IND-AUS,K65,Restrictions on foreign entry,1_4_5,Managers must be national,False,yes,no,no
+IND-AUS,K65,Restrictions on foreign entry,1_50_1,Other restrictions on foreign entry,False,yes,no,no
+IND-AUS,K65,Restrictions on foreign entry,1_5_1,Screening explicitly considers economic interests,False,no,yes,no
+IND-AUS,K65,Restrictions on foreign entry,1_5_3,Memo: thresholds for screening projects,True,no,yes,no
+IND-AUS,K65,Restrictions on foreign entry,1_9_1,Conditions on subsequent transfer of capital and investments,False,no,yes,no
+IND-AUS,K65,Restrictions on movement of people,2_3_1,Limitation on duration of stay for intra-corporate transferees (months),False,24,48,60
+IND-AUS,K65,Restrictions on movement of people,2_3_2,Limitation on duration of stay for contractual services suppliers (months),False,24,48,6
+IND-AUS,K65,Restrictions on movement of people,2_3_3,Limitation on duration of stay for independent services suppliers (months),False,24,48,6
+IND-AUS,K65,Restrictions on movement of people,2_6_1,Laws or regulations establish a process for recognising qualifications gained abroad,False,no,yes,no
+IND-AUS,K65,Other discriminatory measures,3_2_2,Public procurement: Procurement regulation explicitly prohibits discrimination of foreign suppliers,False,no,yes,no
+IND-AUS,K65,Other discriminatory measures,3_2_25,Memo: thresholds above which tender is mandated,True,no,yes,yes
+IND-AUS,K65,Other discriminatory measures,3_2_26,Memo: The procurement process below the value thresholds affects the conditions of competition in favour of local firms,True,no,yes,no
+IND-AUS,K65,Other discriminatory measures,3_2_3,Public procurement: The procurement process affects the conditions of competition in favour of local firms,False,no,yes,no
+IND-AUS,K65,Other discriminatory measures,3_2_8,Access to the procurement market is conditional on reciprocity,False,yes,no,no
+IND-AUS,K65,Other discriminatory measures,3_3_62,Deviation from international standards: Accounting rules (IFRS),False,yes,no,no
+IND-AUS,K65,Other discriminatory measures,3_5_4,Mandatory cessions to domestic reinsurers,False,yes,no,no
+IND-AUS,K65,Other discriminatory measures,3_6_31,Limits on the share of risks that can be ceded to foreign reinsurers,False,yes,no,no
+IND-AUS,K65,Barriers to competition,4_10_17,Restrictions on asset holdings,False,yes,no,no
+IND-AUS,K65,Barriers to competition,4_13_5,Approval by the regulatory authority required for new products or services,False,yes,no,no
+IND-AUS,K65,Barriers to competition,4_13_6,Approval by the regulatory authority required for new rates or fees,False,yes,no,no
+IND-AUS,K65,Barriers to competition,4_3_1,"National, state or provincial government control at least one major firm in the sector",False,yes,no,no
+IND-AUS,K65,Barriers to competition,4_4_13,Publicly-controlled firms or undertakings are subject to rules that affect competition with private insurers,False,yes,no,no
+IND-AUS,K65,Barriers to competition,4_7_118,Compulsory cessions to specified reinsurers,False,yes,no,no
+IND-AUS,K65,Barriers to competition,4_8_6,Limit on the share of risks that can be ceded to reinsurers,False,yes,no,no
+IND-AUS,K65,Regulatory transparency,5_25_31,Memo: Participation in the WTO Reference Paper on Services Domestic Regulation,True,no,yes,yes
+IND-AUS,K65,Regulatory transparency,5_3_1,Range of visa processing time (days),False,3,19,21
+IND-AUS,K65,Regulatory transparency,5_3_3,Cost to obtain a business visa (USD),False,102.5,131.03,169.91
+IND-AUS,K65,Regulatory transparency,5_3_4,Number of documents needed to obtain a business visa,False,5,7,2
+IND-GBR,K65,Restrictions on foreign entry,1_10_1,Restrictions on cross-border mergers and acquisitions (M&A),False,yes,no,no
+IND-GBR,K65,Restrictions on foreign entry,1_1_3,There are limits to the proportion of shares that can be acquired by foreign investors in publicly-controlled firms,False,yes,no,no
+IND-GBR,K65,Restrictions on foreign entry,1_20_5,Cross-border data flows: certain data must be stored locally,False,yes,no,no
+IND-GBR,K65,Restrictions on foreign entry,1_2_3,Legal form: foreign branches are prohibited,False,yes,yes,no
+IND-GBR,K65,Restrictions on foreign entry,1_2_4,Legal form: restrictions on foreign branches,False,yes,yes,no
+IND-GBR,K65,Restrictions on foreign entry,1_3_2,Quotas or economic needs tests are applied in the allocation of licences,False,yes,no,no
+IND-GBR,K65,Restrictions on foreign entry,1_4_4,Board of directors: at least one must be resident,False,yes,yes,no
+IND-GBR,K65,Restrictions on foreign entry,1_4_5,Managers must be national,False,yes,no,no
+IND-GBR,K65,Restrictions on foreign entry,1_4_6,Managers must be resident,False,yes,yes,no
+IND-GBR,K65,Restrictions on foreign entry,1_50_1,Other restrictions on foreign entry,False,yes,no,no
+IND-GBR,K65,Restrictions on foreign entry,1_7_1,Acquisition and use of land and real estate by foreigners is restricted,False,yes,yes,no
+IND-GBR,K65,Restrictions on movement of people,2_2_1,Labour market tests: intra-corporate transferees,False,yes,yes,no
+IND-GBR,K65,Restrictions on movement of people,2_2_2,Labour market tests: contractual services suppliers,False,yes,yes,no
+IND-GBR,K65,Restrictions on movement of people,2_2_3,Labour market tests: independent services suppliers,False,yes,yes,no
+IND-GBR,K65,Restrictions on movement of people,2_3_1,Limitation on duration of stay for intra-corporate transferees (months),False,24,48,60
+IND-GBR,K65,Restrictions on movement of people,2_3_2,Limitation on duration of stay for contractual services suppliers (months),False,24,48,6
+IND-GBR,K65,Restrictions on movement of people,2_3_3,Limitation on duration of stay for independent services suppliers (months),False,24,48,6
+IND-GBR,K65,Restrictions on movement of people,2_50_1,Other restrictions to movement of people,False,no,no,yes
+IND-GBR,K65,Restrictions on movement of people,2_5_12,Appointed actuaries must be nationals or residents,False,yes,yes,no
+IND-GBR,K65,Other discriminatory measures,3_2_1,Public procurement: Explicit preferences for local suppliers,False,yes,yes,no
+IND-GBR,K65,Other discriminatory measures,3_2_25,Memo: thresholds above which tender is mandated,True,no,yes,yes
+IND-GBR,K65,Other discriminatory measures,3_2_8,Access to the procurement market is conditional on reciprocity,False,yes,no,no
+IND-GBR,K65,Other discriminatory measures,3_3_62,Deviation from international standards: Accounting rules (IFRS),False,yes,no,no
+IND-GBR,K65,Other discriminatory measures,3_5_4,Mandatory cessions to domestic reinsurers,False,yes,no,no
+IND-GBR,K65,Other discriminatory measures,3_6_31,Limits on the share of risks that can be ceded to foreign reinsurers,False,yes,no,no
+IND-GBR,K65,Barriers to competition,4_10_17,Restrictions on asset holdings,False,yes,no,no
+IND-GBR,K65,Barriers to competition,4_13_5,Approval by the regulatory authority required for new products or services,False,yes,no,no
+IND-GBR,K65,Barriers to competition,4_13_6,Approval by the regulatory authority required for new rates or fees,False,yes,no,no
+IND-GBR,K65,Barriers to competition,4_3_1,"National, state or provincial government control at least one major firm in the sector",False,yes,no,no
+IND-GBR,K65,Barriers to competition,4_4_13,Publicly-controlled firms or undertakings are subject to rules that affect competition with private insurers,False,yes,no,no
+IND-GBR,K65,Barriers to competition,4_7_118,Compulsory cessions to specified reinsurers,False,yes,no,no
+IND-GBR,K65,Barriers to competition,4_8_6,Limit on the share of risks that can be ceded to reinsurers,False,yes,no,no
+IND-GBR,K65,Barriers to competition,4_9_4,The government has discretionary control over funding of the supervisory agency,False,yes,yes,no
+IND-GBR,K65,Barriers to competition,4_9_52,Length of term of heads of the supervisory authority,False,5,5,8
+IND-GBR,K65,Regulatory transparency,5_25_31,Memo: Participation in the WTO Reference Paper on Services Domestic Regulation,True,no,yes,yes
+IND-GBR,K65,Regulatory transparency,5_3_1,Range of visa processing time (days),False,3,19,21
+IND-GBR,K65,Regulatory transparency,5_3_3,Cost to obtain a business visa (USD),False,102.5,131.03,169.91
+IND-GBR,K65,Regulatory transparency,5_3_4,Number of documents needed to obtain a business visa,False,5,7,2
+IND-GBR,K65,Regulatory transparency,5_9_3,There is a maximum time allowed to the regulator for decisions on applications,False,no,no,yes
